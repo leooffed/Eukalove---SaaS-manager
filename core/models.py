@@ -28,7 +28,7 @@ class UserManager(BaseUserManager):
 
     
 
-class User(models.Model):
+class User(AbstractUser):
     username = None
     email = models.EmailField(unique=True)
     password = models.CharField(max_length=255)
